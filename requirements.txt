@@ -1,0 +1,7 @@
+gradio==5.49.1
+llama-index
+llama-index-llms-openai-like
+llama-index-embeddings-huggingface
+sentence-transformers
+pypdf
+requests
