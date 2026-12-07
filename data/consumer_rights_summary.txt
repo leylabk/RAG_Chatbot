@@ -1,0 +1,25 @@
+
+GERMAN CONSUMER PROTECTION LAW (VERBRAUCHERSCHUTZRECHT) PRACTICAL SUMMARY
+
+1. RIGHT OF WITHDRAWAL (WIDERRUFSRECHT - § 312g, § 355 BGB)
+- Scope: Only for distance sales (online, telephone, catalogue) and off-premises contracts (doorstep sales).
+- Physical Store Purchases (Ladengeschäft): NO statutory right to return or exchange items if they are not defective. Any return or refund in physical stores is purely voluntary customer service (Kulanz).
+- Period: 14 calendar days starting the day after physical receipt of goods.
+- Obligation: The consumer must declare withdrawal explicitly (email, cancellation form, portal). Sending goods back without notice is insufficient.
+- Refunds: Full purchase price and standard outward delivery costs must be refunded within 14 days. Consumer pays return shipping only if notified before purchasing.
+- Non-returnable Items (§ 312g Abs. 2 BGB): Custom/personalized items, sealed hygiene goods once unsealed, unsealed software/audio/video, and date-bound travel/event tickets.
+
+2. STATUTORY DEFECT WARRANTY (GEWÄHRLEISTUNG - §§ 434, 437, 438, 477 BGB)
+- Period: 2 years for newly purchased consumer goods from a business (B2C).
+- Responsible Party: The SELLER (Verkäufer), not the manufacturer.
+- Burden of Proof (§ 477 BGB): If a defect arises within the first 12 months, it is legally presumed to have existed at delivery. After 12 months, the consumer must prove the defect was present at delivery.
+- Remedies (Nacherfüllung): Consumer can choose between repair or replacement. After two unsuccessful repair attempts or refusal by the seller, the consumer can cancel the contract (Rücktritt) for a full refund or demand a price reduction (Minderung).
+- Private Sales: Private individuals (e.g., on Kleinanzeigen) can legally exclude Gewährleistung entirely, provided they do not fraudulently conceal known defects.
+
+3. COMMERCIAL GUARANTEE (GARANTIE) VS. STATUTORY WARRANTY (GEWÄHRLEISTUNG)
+- Gewährleistung is mandatory by federal statute (2 years against seller).
+- Garantie is an optional contractual promise (usually by the manufacturer) and never weakens or replaces statutory Gewährleistung.
+
+4. CONTRACTS & CANCELLATION BUTTON (§ 312k BGB)
+- Online contracts (gyms, streaming, internet) must have a clearly visible cancellation button ("Kündigungsbutton").
+- Automatic roll-overs for contracts signed after March 2022 allow monthly cancellation after the minimum term.
