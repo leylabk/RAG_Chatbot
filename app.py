@@ -118,8 +118,8 @@ print(f"Loaded {len(documents)} document sections.")
 # --------------------------------------------------
 
 text_splitter = SentenceSplitter(
-    chunk_size=600,
-    chunk_overlap=120
+    chunk_size=1000,
+    chunk_overlap=100
 )
 
 vector_index = VectorStoreIndex.from_documents(
