@@ -1,0 +1,7 @@
+embedding_model/
+.gradio/
+sample_data/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pyc
