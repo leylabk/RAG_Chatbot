@@ -118,7 +118,7 @@ print(f"Loaded {len(documents)} document sections.")
 # --------------------------------------------------
 
 text_splitter = SentenceSplitter(
-    chunk_size=1000,
+    chunk_size=500,
     chunk_overlap=100
 )
 
