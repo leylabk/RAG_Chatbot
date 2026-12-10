@@ -8,7 +8,7 @@ The project uses Retrieval-Augmented Generation (RAG) to combine document-based 
 
 **👉 [Open DarkBot – Live Demo](https://3d0c6ad19b0f226569.gradio.live)**
 
-Users can explore questions about:
+Users can explore questions and concerns about:
 - Returning products purchased online
 - Defective products and statutory warranty rights
 - Consumer withdrawal rights
