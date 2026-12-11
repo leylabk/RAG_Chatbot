@@ -15,6 +15,10 @@ Users can explore questions and concerns about:
 - Contract cancellation
 - Relevant provisions of the German Civil Code (BGB)
 
+#### ⏳ **Startup time notice**
+
+> DarkBot runs on Railway in Serverless mode to minimize resource consumption during inactivity.
+> Please allow up to 4 minutes for initialization after periods of inactivity. If you encounter an "Application failed to respond" message, wait briefly and refresh the page.
 
 ## ✨ Key Features
 
