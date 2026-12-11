@@ -6,7 +6,7 @@ The project uses Retrieval-Augmented Generation (RAG) to combine document-based 
 
 ## 🚀 Try DarkBot
 
-**👉 [Open DarkBot – Live Demo](https://3d0c6ad19b0f226569.gradio.live)**
+**👉 [Open DarkBot – Live Demo](https://ragchatbot-production-7c3d3ec3.up.railway.app/)**
 
 Users can explore questions and concerns about:
 - Returning products purchased online
